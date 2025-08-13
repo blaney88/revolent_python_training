@@ -1,0 +1,64 @@
+1.  What is REPL mode?
+    read evaluate print loop
+    statements are executed one at a time
+    Expression results are output automatically
+
+2.  If a variable can be said to contain something, what does it contain?
+    data object - wrong
+    Memory address or reference to an object in memory somewhere
+
+3.  What are the pros and cons of dynamic typing?
+    Pro: Faster to write
+    Pro: the code is more flexible; you can assign any value to any variable
+    Con: potentially buggy
+    Con: you cannot specify the type of a function parameter
+
+4.  Objects of which of the builtin data types are mutable?
+    List and Dict
+
+5.  Why should floats not be used to represent money?
+    They are innacurate and unreliable
+    Float isn't limited to two decimal places
+    Some decimal numbers an't be represented in binary
+
+6.  Why might one argue that the word conversion is a poor choice in relation to type conversion
+    Because you don't actually convert something, you create a new object and reference
+    Python is strongly typed - objects can't change their types
+    When we do a type conversion we are creating a new object
+
+7.  What's the difference between the // and %
+    // is floor division and % is percentage
+    // divides the numbers and truncates the fractional part
+    % divides the numbers and returns the remainder
+
+8.  Whats the difference between the == and is operators?
+    == means to equal and exact value
+    == is equality of value
+    is is equality of reference
+
+9.  Why are logical operators in a group of their own?
+    and and or return one or the other operands
+    e.g. [] and "Hello" yields [] - just returns the thing on the left
+
+10. What does it mean to say that soemthing is truthy?
+    When converted to boolean the value will be True, e.g. "Hi"
+
+11. List some cases where Python will automatically convert an object to a boolean?
+    Conditional statements, loops and logical operators e.g. not [1, 2, 3]
+
+12. What should follow the if, elif and while keywords
+    :? variable?
+    A boolean expression (condition)
+
+13. The builtin range function may be passed three arguements - what are they?
+
+    1. starting index (incl); default = 0
+    2. ending index (excl)
+    3. step (increment or decrement); default = 1
+
+14. What is the point of default values and named arguements?
+    Used for when a user has input an invalid value
+    Provide for flexible signatures and flexible calling
+
+15. How does one write to a global variable in a function?
+    Prefix the variable name with the global keyword
