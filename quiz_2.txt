@@ -1,0 +1,75 @@
+## Quiz 2
+
+1. What effect does the \* have when added to a function parameter?
+
+where the \* prefixes a param. n args will be wrapped in a tuple
+it will pack n args into a tuple
+it is equivalent to Javavarargs and JS's rest parameter
+when added to an arg it does the oposite - it unpacks a container into n arguments
+
+2. Why is the first parameter of every method in a class conventionally named self?
+
+the param. self refers to the object created by **new**
+because it refers to an instance of a class
+
+3. What is the purpose of dunder methods?
+
+the permit the customisation of operator and builtin function behaviour
+e.g. **It** is used to override the < operator behaviour
+
+4. Which containers support slicing?
+
+list, tuple, str (the indexed containers)
+
+5. How does a set differ from a list?
+
+a set cannot contain duplicates
+a set is not indexed/ordered
+
+6. Dict keys must be **\_\_** and ****\_****.
+
+unique and immutable
+
+7. How does one embed an expression in a format string?
+
+name = "Stuart"
+f"Hello {name}"
+
+8. What is a module?
+
+A python file containing functions and classes only
+
+9. Where does Python look for modules?
+
+All the locations specified by sys.path
+All the locations specified by the PYTHONPATH envvar
+
+10. How does one make a module executable?
+
+you would add the script code in an if statement like so: if **name** == "**main**":
+
+11. What does .+ mean in relation to a regex?
+
+one or more of any character except the newline character
+
+12. How does one extract a subset from a string using a regex?
+
+using a capturing group - ()
+
+13. What does it mean to raise an error?
+
+create an error object and pass it down the call stack until:
+
+- it is handled in try except blocks
+- it reaches the interpreter which will write it to stdout and terminate
+
+14. When associated with a try block, under what circs is the else block executed?
+
+Only if no exception is raised in the try block.
+when no exception is raised in the try block
+
+15. What's wrong with having a function return a success/failure flag?
+
+It can be ambiguous and easy to ignore and overlook — exceptions are more explicit and informative.
+
+doing so forces the calling function to include an if statement
